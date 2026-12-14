@@ -168,5 +168,16 @@
    "test_pf": 0.34
   },
   "decision": "réglages actuels conservés (aucune variante validée et meilleure)"
+ },
+ {
+  "date": "2026-12-13 18:22 UTC",
+  "essais": 300,
+  "actuel": {
+   "verdict": "NO EDGE",
+   "train_pct": -2.05,
+   "test_pct": -6.15,
+   "test_pf": 0.21
+  },
+  "decision": "réglages actuels conservés (aucune variante validée et meilleure)"
  }
 ]
